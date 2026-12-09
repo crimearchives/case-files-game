@@ -1,7 +1,7 @@
-CASE FILES v0.9 — Criminal Archives
-1. Extract this ZIP. Upload all its contents (not the ZIP itself) to the main branch of the existing GitHub repository. Allow existing files with matching names to be updated.
-2. Commit changes; check GitHub Actions for successful Pages deployment.
-3. Open https://crimearchives.github.io/case-files-game/?v=9 and refresh.
-4. This version has new stories and a new save namespace. Old saves are not migrated. No Firebase or paid API needed.
-5. On iPhone, open in Safari, Share > Add to Home Screen > Open as Web App (if offered).
-Avoid opening cases09.js if you don't want spoilers. Client-side solutions are not protected against inspecting source code.
+CASE FILES v1.0 — Shattered Truths (playable rebuild, visual assets incomplete)
+1. Extract ZIP. Upload index.html, criminal10.js, criminal10.css, cases10.js, manifest.webmanifest and assets/ into root of GitHub repository, preserving subfolders. Commit and check GitHub Actions deployment. Open /index.html?release=10.
+2. Old version remains in existing repository but new index references unique versioned files. Do not delete old game assets before upload. Save data uses a separate cf10 namespace: old story progress does not transfer.
+3. Six fictional cases, 70 chapters, 47 rooms, 109 exhibit/record entries, 24 characters. Four murder and two theft stories. Case solutions are in source code; don't open cases10.js if playing.
+4. Six main rooms use separately generated 1672 x 941 photographs. Maya's interview uses an individually generated HD photo. Other room/character scenes use scalable SVG illustrations, not photorealistic HD replacements. Evidence models are stylized 2.5D (CSS perspective), not full 360-degree 3D meshes. Photographic rooms use subtle click targets. Actual forensic photos and some uniquely matching objects remain unmade. No fake photograph is presented as a different clue. Documents and transcripts are text-based.
+5. Browser tests use Chromium DOM injection because navigation to local web server was blocked by environment policy. Not deployed or tested on real GitHub Pages / iPhone. Human playtime, difficulty and story quality are not validated. 2–4 hours per case is a goal, not an achieved result.
+6. No external API, no Firebase, no paid subscription needed. Internet needed for first load on GitHub Pages; localStorage persists game progress on the same device/browser.
