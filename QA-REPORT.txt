@@ -1,0 +1,6 @@
+CASE FILES v2.0 — QA
+Static checks: 128 existing asset files byte-identical to Batch 10; all 49 room image references and 24 seated photo references exist and meet 1600x900 minimum; 146 hotspot coordinates in range; room native dimensions match images. Node syntax checks passed for all 3 JS files.
+Chromium in-memory (URL navigation blocked in test environment; concatenated actual source and mocked localStorage, real DOM/CSS, accelerated page-turn timers):
+1366x768 BM: 6 cases, 108 chapters, 146 items, 125 documents, 30 digital entries, 76 questions, 12 source review prompts, 10 schematic models, 6 comparisons, 12 late exhibits hidden, 6 correct and 6 wrong verdicts.
+390x844 EN: same counts.
+Tested by scripted DOM click paths; not a human playtest. Full routes and physical phone browser not verified; deployment not performed.
